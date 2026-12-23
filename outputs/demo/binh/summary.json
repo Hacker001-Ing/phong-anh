@@ -1,0 +1,24 @@
+{
+  "status": "accepted",
+  "reason": "Đủ điểm khớp và vùng chồng hợp lệ.",
+  "pairs": [
+    {
+      "raw": 1118,
+      "filtered": 249,
+      "inliers": 136
+    }
+  ],
+  "noise_sigma": 20,
+  "crop": [
+    475,
+    685,
+    270,
+    185
+  ],
+  "psnr_db": {
+    "input": 22.25,
+    "gaussian": 30.71,
+    "restored": 31.34
+  },
+  "blur": 9
+}

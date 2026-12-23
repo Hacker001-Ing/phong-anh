@@ -1,0 +1,44 @@
+{
+  "a black water bottle on a table": [
+    {
+      "scene": "binh",
+      "score": 0.33018
+    },
+    {
+      "scene": "giay",
+      "score": 0.21252
+    },
+    {
+      "scene": "ba_lo",
+      "score": 0.21145
+    }
+  ],
+  "a black backpack on a blue stool": [
+    {
+      "scene": "ba_lo",
+      "score": 0.28896
+    },
+    {
+      "scene": "giay",
+      "score": 0.24156
+    },
+    {
+      "scene": "binh",
+      "score": 0.22055
+    }
+  ],
+  "a pair of blue sneakers": [
+    {
+      "scene": "giay",
+      "score": 0.30861
+    },
+    {
+      "scene": "ba_lo",
+      "score": 0.1955
+    },
+    {
+      "scene": "binh",
+      "score": 0.17298
+    }
+  ]
+}

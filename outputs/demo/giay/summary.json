@@ -1,0 +1,14 @@
+{
+  "status": "single",
+  "reason": "Dùng ảnh đơn.",
+  "pairs": [],
+  "noise_sigma": 0,
+  "crop": [
+    288,
+    384,
+    288,
+    384
+  ],
+  "psnr_db": {},
+  "blur": 9
+}
